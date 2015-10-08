@@ -9,4 +9,3 @@ Check available taxis and cabs in your area and their prices for making better j
 
 1. [Environment Setup](https://github.com/raze1392/Taxistop/wiki/Environment-Setup)
 2. [API Details](https://github.com/raze1392/Taxistop/wiki/TaxiStop-APIs---v1)
-3. [Beta Server](https://bitbucket.org/chanakyadevelopers/taxistop/wiki/Beta%20server
