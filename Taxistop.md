@@ -7,12 +7,6 @@ Check available taxis and cabs in your area and their prices for making better j
 
 ### Internal Developers
 
-1. Getting Internal developer API key
-2. [Environment Setup](https://github.com/raze1392/Taxistop/wiki/Environment-Setup)
-3. [API Details](https://bitbucket.org/chanakyadevelopers/taxistop/wiki/TaxiStop%20APIs%20-%20v1)
-4. [Beta Server](https://bitbucket.org/chanakyadevelopers/taxistop/wiki/Beta%20server)
-
-### External Developers
-
-1. Getting External developer API key
-2. [API Details](https://bitbucket.org/chanakyadevelopers/taxistop/wiki/TaxiStop%20APIs%20-%20v1)
+1. [Environment Setup](https://github.com/raze1392/Taxistop/wiki/Environment-Setup)
+2. [API Details](https://github.com/raze1392/Taxistop/wiki/TaxiStop-APIs---v1)
+3. [Beta Server](https://bitbucket.org/chanakyadevelopers/taxistop/wiki/Beta%20server
